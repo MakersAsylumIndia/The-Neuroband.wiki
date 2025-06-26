@@ -1,0 +1,5 @@
+- We worked on perfecting the code for our wrist band, and we faced some issues with our heart rate sensor
+- We also worked out our circuit, and we had to change our code to adapt to our ESP board, as our original code was meant for the arduino board.
+- We polished up our code, making sure our heart rate sensor measured the heart rate at the right time, and we spent a lot of time on our button, as well as figuring that our heart rate sensor senses the heart rate even while the vibration motors are pulsing. 
+- We added some components to our circuits such as a transistor, which ensures there are no spikes in voltage and keeps voltage stable.
+- We also made a 3D circuit diagram for our circuit as of now, so we can plan out how it fits into our wristband
