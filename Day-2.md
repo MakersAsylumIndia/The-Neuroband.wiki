@@ -1,4 +1,4 @@
-### **What we did**
+### **Learning Engineering Fundamentals**
 
 * We primarily spent this day learning 3 very important skills, which included-
 1. Laser Cutting- We learned the processes of laser cutting and the different ways in which the lasers are concentrated on the material.. Using the Lightburn desktop app, we created a design for our maker badge, with some lines marked for engraving and others for cutting. We were shown the laser-cutting machine up close and could see the combination of mirrors that were used to guide the light.
