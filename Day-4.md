@@ -1,5 +1,11 @@
-- We worked on perfecting the code for our wrist band, and we faced some issues with our heart rate sensor
-- We also worked out our circuit, and we had to change our code to adapt to our ESP board, as our original code was meant for the arduino board.
-- We polished up our code, making sure our heart rate sensor measured the heart rate at the right time, and we spent a lot of time on our button, as well as figuring that our heart rate sensor senses the heart rate even while the vibration motors are pulsing. 
-- We added some components to our circuits such as a transistor, which ensures there are no spikes in voltage and keeps voltage stable.
-- We also made a 3D circuit diagram for our circuit as of now, so we can plan out how it fits into our wristband
+**A day full of roadblocks, but also full of breakthroughs!**
+
+* We also worked on our circuit, and we had to change our code to adapt to the ESP32, as our original code was meant for the Arduino board.
+* We worked on perfecting the code for our wristband, but we faced some issues with our heart rate sensor.
+* Instead of giving up at this roadblock, we stayed persistent, asking for help from almost every one of the mentors and ensuring that the ESP32 received the correct readings from the pulse sensor. This took a while, since erroneous readings had to be mitigated too.
+* Finally, we succeeded and the pulse sensor's readings were being displayed perfectly. 
+* We also made sure that the heart rate sensor senses the heart rate even while the vibration motors are pulsing. 
+
+* We also found an issue with the electrical aspect of the project. The board would not be able to supply enough current to run the vibration motors without getting damaged. 
+* To fix this problem, we simply used a transistor so we could use the voltage from the pin simply as an amplifier for the vibration motors which were connected to an external 6V battery.
+* The addition of diodes in parallel with the vibration motors ensured that there was no damage due to voltage spikes. 
