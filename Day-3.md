@@ -1,3 +1,5 @@
+**Testing, Decision-making and Identifying USP**
+
 * We tested and finalised all of the components in our circuit, and ensured that all of them worked correctly.
 * We also combined the code for our circuit, and added different components to our basic circuit, and then coded them to work together to achieve the basic aim for our wearable device.
 * We also began soldering some of our components together, such as the vibration motors and our heart rate sensor.
