@@ -1,4 +1,3 @@
-**Day 1**
 
 * We got started creating the basic working model of our neuroband.
 
