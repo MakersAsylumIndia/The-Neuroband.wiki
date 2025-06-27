@@ -1,6 +1,8 @@
-- We began wiring with xiao esp board, and we started to code for this board. We also finalised our code for our project, and we will add the vibration motors soon.
-- We continued working on our online circuit, and we decided on the layout for our final wristband and its components.
-- We constructed a paper prototype for our components, and we began making a 3d model for our components to fit into for our wearable.
+- We began wiring with Xiao ESP32-C3 board, and started to run the code for this board.
+* Some changes had to be made to ensure that the I2C pins on the new board were being correctly identified within the code.
+* We added the array to provide a list that would take into account the heart rates at which the button have been pressed previously in order to adapt it to the user.
+- The layout for our final wristband and its components was decided upon. 
+- We constructed a paper prototype for our components.
 ...
 ![IMG_4487](https://github.com/user-attachments/assets/e921ff0a-f051-4988-8b24-1670b26a34ad)
 
