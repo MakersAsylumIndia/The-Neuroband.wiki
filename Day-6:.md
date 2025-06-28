@@ -1,0 +1,4 @@
+- We soldered our components to our PCB. We also soldered our vibration motors together, in a parallel circuit. We connected them with wires, which we then soldered to our PCB board. 
+- We also started and finished our pitch presentation, which included parts such as impact, setbacks and how we solved them, the problem statement as well as an explanation for our project. 
+- We tested our circuit with our code, and this helped us see whether the joints that we soldered worked properly. We found that most components worked well, but unfortunately our button wasn't working. 
+- We cut the PCB that we soldered, and then placed it inside the wristband, and we used glue to stick the components to the inside of the wristband.
